@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css">
+    <title>Add Users page</title>
+</head>
+<body>
+     <h2>Welcome to the Books Management System</h2>
+
+     <nav>
+        <ul>
+            <li><a href="/" class="home">Home</a></li>
+        </ul>
+        <ul>
+            <li><a href="/books">Books</a></li>
+            <li><a href="/users">Users</a></li>
+        </ul>
+        <ul>
+            <li><a href="/books/addBooks">Add Books</a></li>
+            <li><a href="/users/addUsers">Add Users</a></li>
+        </ul>
+     </nav>
+    
+     <h2>Add New User</h2>
+     <form action="/users/addUsers" method="post" class="user">
+        <label for="name">Name :</label> 
+        <input type="text" name="name" id="name"/><br><br>
+        <label for="age">Age :</label> 
+        <input type="number" name="age" id="age"/><br><br>
+         <button type="submit">Submit</button>
+     </form>
+
+</body>
+</html>

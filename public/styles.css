@@ -1,0 +1,79 @@
+
+
+nav{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: bisque;
+    gap: 50px;
+}
+
+nav ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+nav a{
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: large;
+}
+
+nav a:hover
+{
+   color: rgb(199, 123, 24);
+   
+}
+
+h2{
+    text-align: center;
+    padding: 10px;
+}
+
+.book {
+    
+    width: 500px;   
+    height: 500px;    /* set a fixed width for the form */
+     margin: 0 auto;     
+    padding: 20px;       
+    border: 1px solid #ccc;  /* optional border */
+    border-radius: 30px;      /* optional rounded corners */
+}
+
+form label
+{
+    font-size: larger;    /* optional bold text for labels */
+    color: brown;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
+}
+
+form input{
+    width: 80%;
+    padding: 12px;
+    border: 2px solid rgb(222, 220, 220);
+    border-radius: 30px;
+    margin: 20px;
+     
+}
+
+form button{
+    border-radius: 30px;
+    width:150px;
+    height: 60px;
+   display: block;      /* make it block so margin works */
+    margin: 0 auto;      /* horizontally centers the button */
+    padding: 10px 20px;
+   
+}
+
+.user
+{
+    width: 500px;   
+    height: 330px;    /* set a fixed width for the form */
+     margin: 0 auto;     
+    padding: 20px;       
+    border: 1px solid #ccc;  /* optional border */
+    border-radius: 30px; 
+}
